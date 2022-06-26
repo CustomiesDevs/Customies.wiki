@@ -70,7 +70,7 @@ public function onEnable(): void {
 > More information about creative categories and groups can be found on [docs.microsoft.com](https://docs.microsoft.com/en-us/minecraft/creator/reference/content/blockreference/examples/blockcomponents/minecraftblock_creative_category).
 
 # Getting A Block
-To get a custom block, you need to use the `CustomiesBlockFactory` instead of the regular block factory so you can get the block from the custom identifier.
+To get a custom block you need to use the `CustomiesBlockFactory` instead of the regular block factory so you can get the block from the custom identifier instead of a numeric id.
 ```php
 $block = CustomiesBlockFactory::getInstance()->get("customies:example_block");
 ```
