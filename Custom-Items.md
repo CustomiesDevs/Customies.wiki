@@ -1,3 +1,4 @@
+# Registering an Item
 Registering a custom item is as simple as registering a normal item, but the ID is calculated for you. All you need to
 do is use the `CustomiesItemFactory` class to register the item, and fetch it as you would with a vanilla item.
 
