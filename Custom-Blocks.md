@@ -1,5 +1,5 @@
 # Basics
-Registering a custom block can either be done with or without a model using the `CustomiesBlockFactory` class. Without a model all you need to do is register the block by providing a Closure and the identifier of the block. The closure must be of the type `Closure(int): Block`, where the int is the ID that should be used for the block. This **DOES NOT** allow you to use a custom ID for the block, and will cause issues if you do not use the provided value.
+Registering a custom block can either be done with or without a model using the `CustomiesBlockFactory` class. Without a model all you need to do is register the block by providing a `Closure` and the identifier of the block. The closure must be of the type `Closure(int): Block`, where the int is the ID that should be used for the block. This **DOES NOT** allow you to use a custom ID for the block, and will cause issues if you do not use the provided value.
 
 ```php
 use customiesdevs\customies\block\CustomiesBlockFactory;
@@ -77,7 +77,7 @@ public function onEnable(): void {
 > More information about creative categories and groups can be found on [docs.microsoft.com](https://docs.microsoft.com/en-us/minecraft/creator/reference/content/blockreference/examples/blockcomponents/minecraftblock_creative_category).
 
 # Updating from v1.0.7 -> v1.1.0
-In Customise v1.1.0, the method for registering custom blocks changed to be more dynamic and user friendly. Instead of providing the name and BlockBreakInfo to the registerBlock() method, you are now required to provide a Closure which returns a Block with the provided ID. Below is an example difference between the two versions for registering a custom block.
+In Customise v1.1.0, the method for registering custom blocks changed to be more dynamic and user friendly. Instead of providing the name and `BlockBreakInfo` to the `registerBlock()` method, you are now required to provide a `Closure` which returns a `Block` with the provided ID. Below is an example difference between the two versions for registering a custom block.
 ```diff
 use customiesdevs\customies\block\CustomiesBlockFactory;
 use pocketmine\block\BlockBreakInfo;
