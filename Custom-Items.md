@@ -67,3 +67,20 @@ $this->initComponent("example_item", 64, $creativeInfo);
 ```
 
 > More information about creative categories and groups can be found on [docs.microsoft.com](https://docs.microsoft.com/en-us/minecraft/creator/reference/content/blockreference/examples/blockcomponents/minecraftblock_creative_category).
+
+# Regulating held item scale
+If you are using a custom item that has a texture larger than 16x16 pixels, you may notice the scale of the item also increases when held in a player's hand. To solve this you can use the `setupRenderOffsets()` method inside the `ItemComponentsTrait`. This requires the `initComponent()` method to first be called. The method accepts two integers for the width and height of the image, and an optional bool for if the item is hand equipped, e.g. a sword/tool.
+```php
+use customiesdevs\customies\item\ItemComponents;
+use customiesdevs\customies\item\ItemComponentsTrait;
+use pocketmine\item\Item;
+
+class ExampleItem extends Item implements ItemComponents {
+	use ItemComponentsTrait;
+
+	public function __construct() {
+		$this->initComponent("example_item", 64);
+		$this->setupRenderOffsets(32, 32, true);
+	}
+}
+```
