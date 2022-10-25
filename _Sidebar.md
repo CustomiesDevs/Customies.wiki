@@ -1,5 +1,5 @@
 - [Home](https://github.com/CustomiesDevs/Customies/wiki)
 - [Custom Block Guides](https://github.com/CustomiesDevs/Customies/wiki/Custom-Blocks)
   - [Block Permutation Guides](https://github.com/CustomiesDevs/Customies/wiki/Block-Permutations)
-- [Custom Entity Guides](https://github.com/CustomiesDevs/Customies/wiki/Custom-Entities) guides
-- [Custom Item Guides](https://github.com/CustomiesDevs/Customies/wiki/Custom-Items) guides
+- [Custom Entity Guides](https://github.com/CustomiesDevs/Customies/wiki/Custom-Entities)
+- [Custom Item Guides](https://github.com/CustomiesDevs/Customies/wiki/Custom-Items)
