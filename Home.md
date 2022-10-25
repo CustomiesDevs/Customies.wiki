@@ -1,5 +1,9 @@
 Welcome to the Customies wiki!
 
-- [Custom Block](https://github.com/CustomiesDevs/Customies/wiki/Custom-Blocks) guides
-- [Custom Entity](https://github.com/CustomiesDevs/Customies/wiki/Custom-Entities) guides
-- [Custom Item](https://github.com/CustomiesDevs/Customies/wiki/Custom-Items) guides
+# Content
+- [Custom Block Guides](https://github.com/CustomiesDevs/Customies/wiki/Custom-Blocks)
+  - [Block Permutation Guides](https://github.com/CustomiesDevs/Customies/wiki/Block-Permutations)
+- [Custom Entity Guides](https://github.com/CustomiesDevs/Customies/wiki/Custom-Entities)
+- [Custom Item Guides](https://github.com/CustomiesDevs/Customies/wiki/Custom-Items)
+
+> Customies is just a plugin which provides an API for developers to register custom features. Developers are expected to create the resource pack themselves, and should use resources like [wiki.bedrock.dev](https://wiki.bedrock.dev) for guides on creating them. For support with the Customies API, you can [join our Discord](https://discord.gg/Tm6wGxWqgh).

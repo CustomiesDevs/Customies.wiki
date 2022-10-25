@@ -14,7 +14,7 @@ public function onEnable(): void {
 // ...
 ```
 
-# Getting An Item
+# Getting an Item
 To get a custom item you need to use the `CustomiesItemFactory` instead of the regular item factory so you can get the item from the custom identifier instead of needing a numeric id.
 ```php
 $item = CustomiesItemFactory::getInstance()->get("customies:example_item");
@@ -69,7 +69,7 @@ $this->initComponent("example_item", 64, $creativeInfo);
 
 > More information about creative categories and groups can be found on [docs.microsoft.com](https://docs.microsoft.com/en-us/minecraft/creator/reference/content/blockreference/examples/blockcomponents/minecraftblock_creative_category).
 
-# Regulating held item scale
+# Regulating Held Item Scale
 If you are using a custom item that has a texture larger than 16x16 pixels, you may notice the scale of the item also increases when held in a player's hand. To solve this you can use the `setupRenderOffsets()` method inside the `ItemComponentsTrait`. This requires the `initComponent()` method to first be called. The method accepts two integers for the width and height of the image, and an optional bool for if the item is hand equipped, e.g. a sword/tool.
 ```php
 use customiesdevs\customies\item\ItemComponents;

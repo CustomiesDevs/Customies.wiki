@@ -16,7 +16,7 @@ class ExampleEntity extends Entity {
 }
 ```
 
-# Registering An Entity
+# Registering an Entity
 Registering a custom entity is as simple as registering a normal entity. All you need to do is use the `CustomiesEntityFactory` class to register the entity and use the same identifier from the previous step.
 
 ```php
@@ -33,7 +33,7 @@ public function onEnable(): void {
 
 > If you want to provide your own creation function, you can provide a `Closure(World $world, CompoundTag $nbt): Entity` as the 3rd argument.
 
-# Creating An Entity
+# Creating an Entity
 Creating a custom entity is identical to how you would do it normally with any other entity, and the same applies for spawning it.
 ```php
 $entity = new ExampleEntity(...);
