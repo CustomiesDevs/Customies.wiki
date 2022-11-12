@@ -4,11 +4,12 @@ Registering a custom block can either be done with or without a model using the 
 ```php
 use customiesdevs\customies\block\CustomiesBlockFactory;
 use pocketmine\block\BlockBreakInfo;
+use pocketmine\block\BlockIdentifier;
 
 // ...
 
 public function onEnable(): void {
-	CustomiesBlockFactory::getInstance()->registerBlock(fn(int $id) => new Block(new BlockIdentifier($id), "Example Block", new BlockBreakInfo(1)), "customies:example_block");
+	CustomiesBlockFactory::getInstance()->registerBlock(fn(int $id) => new Block(new BlockIdentifier($id, 0), "Example Block", new BlockBreakInfo(1)), "customies:example_block");
 }
 
 // ...
@@ -34,6 +35,7 @@ use customiesdevs\customies\block\CustomiesBlockFactory;
 use customiesdevs\customies\block\Material;
 use customiesdevs\customies\block\Model;
 use pocketmine\block\BlockBreakInfo;
+use pocketmine\block\BlockIdentifier;
 use pocketmine\math\Vector3;
 
 // ...
@@ -41,7 +43,7 @@ use pocketmine\math\Vector3;
 public function onEnable(): void {
 	$material = new Material(Material::TARGET_ALL, "example", Material::RENDER_METHOD_ALPHA_TEST);
 	$model = new Model([$material], "geometry.example", new Vector3(-8, 0, -8), new Vector3(16, 16, 16));
-	CustomiesBlockFactory::getInstance()->registerBlock(fn(int $id) => new Block(new BlockIdentifier($id), "Example Block", new BlockBreakInfo(1)), "customies:example_block", $model);
+	CustomiesBlockFactory::getInstance()->registerBlock(fn(int $id) => new Block(new BlockIdentifier($id, 0), "Example Block", new BlockBreakInfo(1)), "customies:example_block", $model);
 }
 
 // ...
@@ -60,6 +62,7 @@ use customiesdevs\customies\block\Material;
 use customiesdevs\customies\block\Model;
 use customiesdevs\customies\item\CreativeInventoryInfo;
 use pocketmine\block\BlockBreakInfo;
+use pocketmine\block\BlockIdentifier;
 use pocketmine\math\Vector3;
 
 // ...
@@ -68,7 +71,7 @@ public function onEnable(): void {
 	$material = new Material(Material::TARGET_ALL, "example", Material::RENDER_METHOD_ALPHA_TEST);
 	$model = new Model([$material], "geometry.example", new Vector3(-8, 0, -8), new Vector3(16, 16, 16));
 	$creativeInfo = new CreativeInventoryInfo(CreativeInventoryInfo::CATEGORY_NATURE, CreativeInventoryInfo::GROUP_WOOD);
-	CustomiesBlockFactory::getInstance()->registerBlock(fn(int $id) => new Block(new BlockIdentifier($id), "Example Block", new BlockBreakInfo(1)), "customies:example_block", $model, $creativeInfo);
+	CustomiesBlockFactory::getInstance()->registerBlock(fn(int $id) => new Block(new BlockIdentifier($id, 0), "Example Block", new BlockBreakInfo(1)), "customies:example_block", $model, $creativeInfo);
 }
 
 // ...
@@ -81,12 +84,13 @@ In Customise v1.1.0, the method for registering custom blocks changed to be more
 ```diff
 use customiesdevs\customies\block\CustomiesBlockFactory;
 use pocketmine\block\BlockBreakInfo;
+use pocketmine\block\BlockIdentifier;
 
 // ...
 
 public function onEnable(): void {
 -	CustomiesBlockFactory::getInstance()->registerBlock(Block::class, "customies:example_block", "Example Block", new BlockBreakInfo(1));
-+	CustomiesBlockFactory::getInstance()->registerBlock(fn(int $id) => new Block(new BlockIdentifier($id), "Example Block", new BlockBreakInfo(1)));
++	CustomiesBlockFactory::getInstance()->registerBlock(fn(int $id) => new Block(new BlockIdentifier($id, 0), "Example Block", new BlockBreakInfo(1)));
 }
 
 // ...
